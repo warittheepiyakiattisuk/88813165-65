@@ -1,1 +1,1 @@
-# 88813165-65 name Waritthee Piyakiattisuk (Tonkla) 69160143 SE BUU
+# 88813165-65 Hello, my name is Waritthi Piyakiatsuk (วริทธีร์ ปิยเกียรติสุข) a Software Engineering student at the Faculty of Informatics, Burapha University.
